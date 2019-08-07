@@ -4,6 +4,9 @@ http://www.saramin.co.kr/zf_user/jobs/view?rec_idx=33002829
 
 https://www.motorgraph.com/news/articleView.html?idxno=22305
 
+http://www.autoherald.co.kr/news/articleView.html?idxno=32928
+
+
 
 
 Back-end 개발(신입)
