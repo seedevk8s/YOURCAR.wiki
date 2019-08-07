@@ -8,6 +8,11 @@ http://www.autoherald.co.kr/news/articleView.html?idxno=32928
 
 http://www.businesspost.co.kr/BP?command=article_view&num=124527
 
+https://www.jobplanet.co.kr/companies/309392/job_postings/367304/it%EA%B0%9C%EB%B0%9C-webbackend/%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%97%94%EC%B9%B4%EB%8B%B7%EC%BB%B4
+
+
+
+
 
 
 
