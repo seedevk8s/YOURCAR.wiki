@@ -6,6 +6,9 @@ https://www.motorgraph.com/news/articleView.html?idxno=22305
 
 http://www.autoherald.co.kr/news/articleView.html?idxno=32928
 
+http://www.businesspost.co.kr/BP?command=article_view&num=124527
+
+
 
 
 
