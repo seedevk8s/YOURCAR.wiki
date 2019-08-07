@@ -2,6 +2,8 @@ https://www.wanted.co.kr/wd/22514?referer_id=600466
 
 http://www.saramin.co.kr/zf_user/jobs/view?rec_idx=33002829
 
+https://www.motorgraph.com/news/articleView.html?idxno=22305
+
 
 
 Back-end 개발(신입)
