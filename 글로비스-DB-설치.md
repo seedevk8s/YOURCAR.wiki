@@ -8,3 +8,6 @@ DataGrip previous releases
 =>
 https://confluence.jetbrains.com/display/DBE/DataGrip+previous+releases
 
+삭제
+https://wookoa.tistory.com/304
+
